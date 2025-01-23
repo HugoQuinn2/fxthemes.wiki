@@ -1,5 +1,3 @@
-# Date Picker
-
 ## Date Picker XML Structure
 
 ```ascii
